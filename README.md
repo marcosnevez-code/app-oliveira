@@ -3,9 +3,9 @@
 App gratuito para ler a Bíblia inteira com um guia diário de capítulos.
 **Sem anúncios, sem cadastro, sem coleta de dados e funciona sem internet.**
 
-## ⬇️ [Baixar o Oliveira para Android](https://github.com/marcosnevez-code/app-oliveira/releases/latest/download/Oliveira.apk)
+## ⬇️ [Baixar o Oliveira para Android](https://github.com/marcosnevez-code/app-oliveira/raw/main/Oliveira.apk)
 
-Requer Android 7.0 ou mais recente. Tamanho aproximado: 7 MB.
+Versão 1.1.1 · requer Android 7.0 ou mais recente · 7 MB.
 
 ## O que o app faz
 
@@ -34,6 +34,10 @@ Baixe a versão nova pelo mesmo link e instale por cima. Suas leituras, marcador
 ## Autenticidade
 
 Todas as versões são assinadas com a mesma chave. Impressão digital SHA-256 do certificado:
+
+SHA-256 do arquivo da versão 1.1.1: `1e0625b1ed3fdc26350a4df997b6c885a5e9d6ca0d1b4f7d0e3065afbcc8471f`
+
+Impressão digital do certificado de assinatura:
 
 ```
 D5:B0:7F:EB:46:F2:09:01:21:48:5A:1A:2F:FD:25:2C:84:AD:A6:56:3D:BB:7C:40:DA:11:A7:1C:CC:5B:0F:90
